@@ -22,6 +22,13 @@ More information will be added as the project develops.
 - Follow maintainable frontend development practices.
 - Document the development process.
 
+## Capstone Deliverables
+
+- A responsive frontend application that addresses a clear user need.
+- At least one meaningful AI-powered feature integrated into the user experience.
+- Accessible, semantic HTML with maintainable CSS and JavaScript.
+- Documentation covering setup, core features, and the development process.
+
 ## Development
 
 This project is developed using Visual Studio Code, GitHub, and GitHub Copilot.
